@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0f1117"/>
+  <rect width="192" height="192" rx="40" fill="url(#g)"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e2840"/>
+      <stop offset="1" stop-color="#0f1117"/>
+    </linearGradient>
+  </defs>
+  <!-- Chat bubble -->
+  <path d="M48 96 C48 68 68 50 96 50 C124 50 144 68 144 96 C144 124 124 142 96 142 L48 152 L58 136 C51 128 48 112 48 96 Z"
+        fill="none" stroke="#3b82f6" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Dots -->
+  <circle cx="80" cy="96" r="7" fill="#3b82f6"/>
+  <circle cx="96" cy="96" r="7" fill="#3b82f6"/>
+  <circle cx="112" cy="96" r="7" fill="#3b82f6"/>
+</svg>
